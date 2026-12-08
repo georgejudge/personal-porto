@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering Portfolio | CAD, Electronics & Technical Ops</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <span class="mono-tag">ENG // PORTFOLIO</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" class="btn-icon" aria-label="Toggle Dark/Light Mode" title="Toggle Theme">
+          <span id="theme-icon">☀</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          <span>Available for Full-Time Roles &amp; Freelance Contracts</span>
+        </div>
+        <h1>Hardware Design, CAD &amp; Production Documentation.</h1>
+        <p class="hero-sub">
+          End-to-end engineering support—bridging mechanical CAD, custom electronics, 
+          structured Bills of Materials (BoMs), and clear assembly instructions.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects ↓</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Index -->
+    <section id="projects" class="section border-top">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker mono-tag">01 // INDEX</span>
+            <h2>Selected Projects</h2>
+          </div>
+          <!-- Discipline Filter Tabs -->
+          <div class="filter-bar" role="group" aria-label="Filter projects by discipline">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="electronics">Electronics</button>
+            <button class="filter-btn" data-filter="cad">CAD &amp; Mech</button>
+            <button class="filter-btn" data-filter="docs">Docs &amp; BoM</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <!-- Project Card 1 -->
+          <article class="project-card" data-tags="electronics cad docs">
+            <a href="projects/project-01.html" class="card-link">
+              <div class="card-thumb">
+                <div class="placeholder-img">16:9 CAD / HARDWARE PHOTO</div>
+              </div>
+              <div class="card-body">
+                <div class="tag-list">
+                  <span class="tag">Electronics</span>
+                  <span class="tag">CAD</span>
+                  <span class="tag">BoM &amp; SOP</span>
+                </div>
+                <h3>Optical Tape Encoder &amp; Housing</h3>
+                <p>Compact quadrature sensor PCB with a custom 3D-printed slotted aperture enclosure and full assembly SOP.</p>
+                <span class="card-cta mono-tag">Read Spec &amp; Case Study →</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card" data-tags="cad docs">
+            <a href="projects/project-01.html" class="card-link">
+              <div class="card-thumb">
+                <div class="placeholder-img">16:9 EXPLODED ASSEMBLY VIEW</div>
+              </div>
+              <div class="card-body">
+                <div class="tag-list">
+                  <span class="tag">CAD</span>
+                  <span class="tag">Assembly Manual</span>
+                </div>
+                <h3>Linear-Rail Heat-Set Insert Press</h3>
+                <p>Vertical arbor press engineered around profiled linear rails, complete with tolerance drawings and user guide.</p>
+                <span class="card-cta mono-tag">Read Spec &amp; Case Study →</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card" data-tags="electronics docs">
+            <a href="projects/project-01.html" class="card-link">
+              <div class="card-thumb">
+                <div class="placeholder-img">16:9 BOM &amp; SCHEMATIC PREVIEW</div>
+              </div>
+              <div class="card-body">
+                <div class="tag-list">
+                  <span class="tag">Electronics</span>
+                  <span class="tag">BoM Standardization</span>
+                </div>
+                <h3>Component Library &amp; BoM Pipeline</h3>
+                <p>Standardized part numbering system, manufacturer cross-referencing, and automated BoM generation workflow.</p>
+                <span class="card-cta mono-tag">Read Spec &amp; Case Study →</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities Matrix -->
+    <section id="capabilities" class="section border-top">
+      <div class="container">
+        <span class="section-kicker mono-tag">02 // DELIVERABLES</span>
+        <h2>Core Capabilities</h2>
+        <div class="cap-grid">
+          <div class="cap-card">
+            <span class="cap-num mono-tag">A. MECHANICAL</span>
+            <h3>CAD &amp; Enclosure Design</h3>
+            <ul>
+              <li>Parametric 3D part &amp; assembly modeling</li>
+              <li>Tolerance analysis &amp; mechanical fits</li>
+              <li>DFM for 3D printing, laser cutting &amp; CNC</li>
+              <li>Clean STEP, STL, DXF &amp; 2D drawing exports</li>
+            </ul>
+          </div>
+          <div class="cap-card">
+            <span class="cap-num mono-tag">B. HARDWARE</span>
+            <h3>Electronics &amp; PCB Design</h3>
+            <ul>
+              <li>Schematic capture &amp; circuit simulation</li>
+              <li>Multi-layer PCB layout &amp; routing</li>
+              <li>Component selection &amp; lifecycle checks</li>
+              <li>Gerber, drill, pick-and-place &amp; bench bring-up</li>
+            </ul>
+          </div>
+          <div class="cap-card">
+            <span class="cap-num mono-tag">C. OPERATIONS</span>
+            <h3>Documentation &amp; BoM Ops</h3>
+            <ul>
+              <li>Structured, multi-level Bills of Materials</li>
+              <li>Illustrated assembly &amp; testing SOPs</li>
+              <li>Technical specifications &amp; datasheets</li>
+              <li>End-user installation &amp; maintenance manuals</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Tool Stack -->
+    <section id="about" class="section border-top">
+      <div class="container about-grid">
+        <div>
+          <span class="section-kicker mono-tag">03 // PROFILE</span>
+          <h2>Generalist Engineering Approach</h2>
+          <p>
+            Good hardware fails in production when documentation is treated as an afterthought. 
+            I work across the full physical product lifecycle—designing parts and circuit boards 
+            alongside the exact specifications, BoMs, and step-by-step instructions needed to build and maintain them reliably.
+          </p>
+        </div>
+        <div class="spec-box">
+          <h3 class="mono-tag">DAILY TOOL STACK</h3>
+          <dl class="stack-list">
+            <dt>ECAD / Sim</dt>
+            <dd>KiCad, LTspice</dd>
+            <dt>MCAD</dt>
+            <dd>Parametric 3D CAD, STEP/DXF Workflows</dd>
+            <dt>Doc Ops</dt>
+            <dd>Markdown, LaTeX, Spreadsheets, Vector Diagrams</dd>
+            <dt>Automation</dt>
+            <dd>Python (Data/BoM Parsing), Git</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section border-top">
+      <div class="container contact-box">
+        <span class="section-kicker mono-tag">04 // CONTACT</span>
+        <h2>Start a Conversation</h2>
+        <p>Open to full-time engineering/operations roles as well as scoped freelance design and documentation projects.</p>
+        <div class="contact-actions">
+          <button id="copy-email-btn" class="btn btn-primary" data-email="your.email@example.com">
+            Copy Email: your.email@example.com
+          </button>
+          <a href="#" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
+          <a href="#" class="btn btn-secondary" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <span id="copy-feedback" class="copy-feedback mono-tag" aria-live="polite"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer border-top">
+    <div class="container footer-inner">
+      <span class="mono-tag">REV 1.0 // BUILT FOR CLARITY</span>
+      <span class="mono-tag">© 2026 YOUR NAME</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
