@@ -1,11 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Project Spec: Optical Tape Encoder | Engineering Portfolio</title>
   <link rel="stylesheet" href="../styles.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <style>
+    /* html,
+    body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+    } */
+
+    /* CHANGE VIEWER SIZE HERE */
+    model-viewer {
+      width: 100%;
+      height: 100%;
+    }
+  </style>
 </head>
+
 <body>
 
   <!-- Top Navigation -->
@@ -34,7 +52,7 @@
         </div>
         <h1>Optical Tape Encoder &amp; Custom Enclosure</h1>
         <p class="hero-sub">
-          A miniature quadrature optical encoder module designed for 4 mm pitch component tape, 
+          A miniature quadrature optical encoder module designed for 4 mm pitch component tape,
           complete with a 3D-printed slotted aperture housing and assembly documentation.
         </p>
       </div>
@@ -42,24 +60,40 @@
 
     <!-- Full-Width Hero Image -->
     <section class="container">
+      <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          const viewer = document.querySelector('model-viewer');
+          viewer.cameraControls = true;
+          viewer.autoRotate = true;
+        })
+      </script>
       <figure class="hero-figure">
-        <div class="placeholder-img large">HERO PHOTO / RENDER (16:9)</div>
-        <figcaption class="mono-tag">FIG 1.0 — Assembled sensor unit showing PCB alignment and slotted housing.</figcaption>
+        <div class="placeholder-img large">
+          <model-viewer
+            src="https://raw.githubusercontent.com/georgejudge/personal-porto/refs/heads/main/Porto-00/srcs/Lights_Mounts/LightsMountV2.gltf"
+            camera-controls disable-pan orientation="0deg -90deg -45deg" exposure="1"
+            environment-image="https://raw.githubusercontent.com/georgejudge/personal-porto/refs/heads/main/Porto-00/srcs/monochrome_studio_04_1k.hdr"
+            skybox-image="">
+          </model-viewer>
+        </div>
+        <figcaption class="mono-tag">FIG 1.0 — Assembled sensor unit showing PCB alignment and slotted housing.
+        </figcaption>
       </figure>
     </section>
 
     <!-- 2-Column Content + Sticky Spec Sidebar -->
     <section class="section">
       <div class="container project-layout">
-        
+
         <!-- Left Column: Narrative -->
         <div class="project-narrative">
-          
+
           <div class="narrative-block">
             <h2>1. Objective &amp; Constraints</h2>
             <p>
-              Define the core engineering problem here. Explain the physical space envelope, 
-              signal reliability requirements, cost targets, or manufacturing constraints that shaped your design decisions.
+              Define the core engineering problem here. Explain the physical space envelope,
+              signal reliability requirements, cost targets, or manufacturing constraints that shaped your design
+              decisions.
             </p>
           </div>
 
@@ -67,12 +101,13 @@
           <div class="narrative-block">
             <h2>2. Mechanical &amp; CAD Architecture</h2>
             <p>
-              Detail your enclosure geometry, fastener choices, tolerance stack-ups, and DFM adjustments 
+              Detail your enclosure geometry, fastener choices, tolerance stack-ups, and DFM adjustments
               for the target manufacturing method (e.g., FDM/SLA printing or CNC machining).
             </p>
             <figure class="inline-figure">
               <div class="placeholder-img">EXPLODED CAD / SECTION VIEW</div>
-              <figcaption class="mono-tag">FIG 2.0 — Cross-section showing optical aperture alignment and PCB mounting.</figcaption>
+              <figcaption class="mono-tag">FIG 2.0 — Cross-section showing optical aperture alignment and PCB mounting.
+              </figcaption>
             </figure>
           </div>
 
@@ -80,12 +115,13 @@
           <div class="narrative-block">
             <h2>3. Electronics &amp; Validation</h2>
             <p>
-              Summarize circuit architecture, key IC selections (e.g., Schmitt trigger conditioning), 
+              Summarize circuit architecture, key IC selections (e.g., Schmitt trigger conditioning),
               PCB stack-up/routing highlights, and bench test measurements verifying signal integrity.
             </p>
             <figure class="inline-figure">
               <div class="placeholder-img">PCB LAYOUT / OSCILLOSCOPE CAPTURE</div>
-              <figcaption class="mono-tag">FIG 3.0 — 2-layer PCB routing and clean quadrature output waveform.</figcaption>
+              <figcaption class="mono-tag">FIG 3.0 — 2-layer PCB routing and clean quadrature output waveform.
+              </figcaption>
             </figure>
           </div>
 
@@ -93,7 +129,7 @@
           <div class="narrative-block">
             <h2>4. Documentation &amp; BoM Package</h2>
             <p>
-              Every hardware design includes a standardized Bill of Materials with verified manufacturer part numbers, 
+              Every hardware design includes a standardized Bill of Materials with verified manufacturer part numbers,
               alternates, and step-by-step assembly/inspection instructions.
             </p>
 
@@ -145,13 +181,13 @@
             <dl class="stack-list">
               <dt>Status</dt>
               <dd>Prototype Bench-Tested</dd>
-              
+
               <dt>Role</dt>
               <dd>End-to-End Design &amp; Docs</dd>
-              
+
               <dt>Tools Used</dt>
               <dd>KiCad, Parametric CAD, Python</dd>
-              
+
               <dt>Deliverables</dt>
               <dd>
                 <ul class="checklist">
@@ -190,4 +226,5 @@
 
   <script src="../script.js"></script>
 </body>
+
 </html>

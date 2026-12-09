@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Spec: Optical Tape Encoder | Engineering Portfolio</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand">
+        <span class="mono-tag">← BACK TO INDEX</span>
+      </a>
+      <nav class="nav-links">
+        <span class="mono-tag doc-id">DOC-ID: PRJ-001</span>
+        <button id="theme-toggle" class="btn-icon" aria-label="Toggle Dark/Light Mode" title="Toggle Theme">
+          <span id="theme-icon">☀</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Project Header -->
+    <section class="project-hero">
+      <div class="container">
+        <div class="tag-list">
+          <span class="tag">Electronics</span>
+          <span class="tag">Mechanical CAD</span>
+          <span class="tag">BoM &amp; Assembly Docs</span>
+        </div>
+        <h1>Optical Tape Encoder &amp; Custom Enclosure</h1>
+        <p class="hero-sub">
+          A miniature quadrature optical encoder module designed for 4 mm pitch component tape, 
+          complete with a 3D-printed slotted aperture housing and assembly documentation.
+        </p>
+      </div>
+    </section>
+
+    <!-- Full-Width Hero Image -->
+    <section class="container">
+      <figure class="hero-figure">
+        <div class="placeholder-img large">HERO PHOTO / RENDER (16:9)</div>
+        <figcaption class="mono-tag">FIG 1.0 — Assembled sensor unit showing PCB alignment and slotted housing.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 2-Column Content + Sticky Spec Sidebar -->
+    <section class="section">
+      <div class="container project-layout">
+        
+        <!-- Left Column: Narrative -->
+        <div class="project-narrative">
+          
+          <div class="narrative-block">
+            <h2>1. Objective &amp; Constraints</h2>
+            <p>
+              Define the core engineering problem here. Explain the physical space envelope, 
+              signal reliability requirements, cost targets, or manufacturing constraints that shaped your design decisions.
+            </p>
+          </div>
+
+          <!-- Optional Block: Hide or remove if project has no CAD -->
+          <div class="narrative-block">
+            <h2>2. Mechanical &amp; CAD Architecture</h2>
+            <p>
+              Detail your enclosure geometry, fastener choices, tolerance stack-ups, and DFM adjustments 
+              for the target manufacturing method (e.g., FDM/SLA printing or CNC machining).
+            </p>
+            <figure class="inline-figure">
+              <div class="placeholder-img">EXPLODED CAD / SECTION VIEW</div>
+              <figcaption class="mono-tag">FIG 2.0 — Cross-section showing optical aperture alignment and PCB mounting.</figcaption>
+            </figure>
+          </div>
+
+          <!-- Optional Block: Hide or remove if project has no Electronics -->
+          <div class="narrative-block">
+            <h2>3. Electronics &amp; Validation</h2>
+            <p>
+              Summarize circuit architecture, key IC selections (e.g., Schmitt trigger conditioning), 
+              PCB stack-up/routing highlights, and bench test measurements verifying signal integrity.
+            </p>
+            <figure class="inline-figure">
+              <div class="placeholder-img">PCB LAYOUT / OSCILLOSCOPE CAPTURE</div>
+              <figcaption class="mono-tag">FIG 3.0 — 2-layer PCB routing and clean quadrature output waveform.</figcaption>
+            </figure>
+          </div>
+
+          <!-- Signature Block: Documentation & Operations -->
+          <div class="narrative-block">
+            <h2>4. Documentation &amp; BoM Package</h2>
+            <p>
+              Every hardware design includes a standardized Bill of Materials with verified manufacturer part numbers, 
+              alternates, and step-by-step assembly/inspection instructions.
+            </p>
+
+            <!-- Sample Structured BoM Table -->
+            <div class="table-wrapper">
+              <table class="bom-table">
+                <thead>
+                  <tr>
+                    <th>Item</th>
+                    <th>Designator</th>
+                    <th>Qty</th>
+                    <th>Part Number</th>
+                    <th>Description</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="mono-tag">01</td>
+                    <td class="mono-tag">U1, U2</td>
+                    <td>2</td>
+                    <td class="mono-tag">SN74AHC1G14DBVR</td>
+                    <td>Single Schmitt-Trigger Inverter, SOT-23-5</td>
+                  </tr>
+                  <tr>
+                    <td class="mono-tag">02</td>
+                    <td class="mono-tag">D1, D2</td>
+                    <td>2</td>
+                    <td class="mono-tag">APT1608F3C</td>
+                    <td>Infrared Emitter 940nm, 0603 SMD</td>
+                  </tr>
+                  <tr>
+                    <td class="mono-tag">03</td>
+                    <td class="mono-tag">MECH-01</td>
+                    <td>1</td>
+                    <td class="mono-tag">ENC-HSG-REV2</td>
+                    <td>Custom Sensor Housing (3D Print, Matte Black)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Spec Sheet Sidebar -->
+        <aside class="spec-sidebar">
+          <div class="spec-box sticky">
+            <h3 class="mono-tag">PROJECT SPEC SHEET</h3>
+            <dl class="stack-list">
+              <dt>Status</dt>
+              <dd>Prototype Bench-Tested</dd>
+              
+              <dt>Role</dt>
+              <dd>End-to-End Design &amp; Docs</dd>
+              
+              <dt>Tools Used</dt>
+              <dd>KiCad, Parametric CAD, Python</dd>
+              
+              <dt>Deliverables</dt>
+              <dd>
+                <ul class="checklist">
+                  <li>✓ Schematic &amp; Gerber Package</li>
+                  <li>✓ STEP &amp; STL Enclosure Files</li>
+                  <li>✓ Structured Multi-Part BoM</li>
+                  <li>✓ Assembly &amp; Test SOP</li>
+                </ul>
+              </dd>
+            </dl>
+            <div class="sidebar-links">
+              <a href="#" class="btn btn-secondary btn-full">View Sample BoM (CSV)</a>
+              <a href="#" class="btn btn-secondary btn-full">Assembly Guide (PDF)</a>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- Bottom Project Navigation -->
+    <section class="section border-top">
+      <div class="container project-nav-footer">
+        <a href="../index.html" class="btn btn-secondary">← All Projects</a>
+        <a href="project-01.html" class="btn btn-secondary">Next Project →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer border-top">
+    <div class="container footer-inner">
+      <span class="mono-tag">REV 1.0 // BUILT FOR CLARITY</span>
+      <span class="mono-tag">© 2026 YOUR NAME</span>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
